@@ -2,7 +2,7 @@
 id: dec-0018-fcf3c1dae8c3472bace5aad1b7bfbbba
 type: decision
 timestamp: 2026-11-30T17:13:40Z
-last_updated: 2026-11-30T17:15:00Z
+last_updated: 2026-11-30T21:28:15Z
 author: Claude Coffer Maker
 contributors: ["Claude Coffer Maker"]
 tags: []
@@ -39,3 +39,7 @@ The system shall contain the liquid of **one large serving** (the volume of the 
 | UR-G-13 | Clearing effort for spills and drips | `0ae068bc-8780-4314-b200-46989e8c88ca` | Contain and clear spills and drips |
 
 The model now has **20 requirements** (7 base, 13 reach), and `verify_model(OA)` is clean. The four satisfy links are drawn by the engineer in Capella (patching them gives the wrong direction; DEC-0015). With them, every capability would have at least one requirement.
+
+---
+
+**Update: pushed.** Commit `b0f31d40` (the four requirements UR-B-05, UR-B-06, UR-B-07 and UR-G-13) was pushed to the model repo's `master` branch with the engineer's confirmation. The engineer's check in Capella 6.1 and the four satisfy links are pending.
