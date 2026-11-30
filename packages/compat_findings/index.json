@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 19,
+  "entry_count": 20,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -248,6 +248,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0018-22af1e73c893421c95718385e1c0ee26.md"
+    },
+    {
+      "id": "obs-0019-a4d176b32cb9483a83dde72662d4fda7",
+      "type": "observation",
+      "timestamp": "2026-11-30T17:03:34Z",
+      "last_updated": "2026-11-30T17:03:34Z",
+      "title": "## Compat finding 19: creating an exchange item and allocating it by patch works again; a name filter on `browse_model`",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0019-a4d176b32cb9483a83dde72662d4fda7.md"
     }
   ]
 }
