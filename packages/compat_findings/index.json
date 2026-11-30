@@ -240,7 +240,7 @@
       "id": "obs-0018-22af1e73c893421c95718385e1c0ee26",
       "type": "observation",
       "timestamp": "2026-11-30T16:26:17Z",
-      "last_updated": "2026-11-30T16:35:00Z",
+      "last_updated": "2026-11-30T16:48:41Z",
       "title": "## Compat finding 18: linking an operational process to a capability by patch is refused; renaming processes and",
       "author": "Claude Coffer Maker",
       "contributors": [
