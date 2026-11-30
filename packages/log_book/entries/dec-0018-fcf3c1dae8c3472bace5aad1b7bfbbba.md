@@ -2,7 +2,7 @@
 id: dec-0018-fcf3c1dae8c3472bace5aad1b7bfbbba
 type: decision
 timestamp: 2026-11-30T17:13:40Z
-last_updated: 2026-11-30T17:13:40Z
+last_updated: 2026-11-30T17:15:00Z
 author: Claude Coffer Maker
 contributors: ["Claude Coffer Maker"]
 tags: []
@@ -26,3 +26,16 @@ The system shall contain the liquid of **one large serving** (the volume of the 
 - As understood, "one large serving" means the largest serving the system offers; confirm if a different size was meant.
 
 **Open:** the other tuning questions in NOTE-0008 (the safety standards statement, the operating ranges, which standards apply).
+
+---
+
+**Update: the four requirements are in the model (local commit `b0f31d40`, not pushed at the time of writing).** At the engineer's request, UR-B-05, UR-B-06 and UR-B-07 were added to the "Base User Requirements" module and UR-G-13 to the "Reach Requirements" module, using the field mapping in DEC-0012: ID as name and prefix, short title in the long name, the statement as text, and rationale, capability to satisfy, verification, evidence and source in the description. UR-B-05 uses the revised wording above.
+
+| Requirement | Title | UUID | Capability to satisfy (link to draw in Capella) |
+|---|---|---|---|
+| UR-B-05 | Spill and drip containment | `a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1` | Contain and clear spills and drips |
+| UR-B-06 | Safe everyday use | `6df41463-15ae-48c0-890b-4f581d8f33af` | Operate safely around heat, electricity and sharp parts |
+| UR-B-07 | Operating conditions | `51de8dc9-b1d8-42c9-acbb-d9600af0a3ea` | Operate across a range of conditions |
+| UR-G-13 | Clearing effort for spills and drips | `0ae068bc-8780-4314-b200-46989e8c88ca` | Contain and clear spills and drips |
+
+The model now has **20 requirements** (7 base, 13 reach), and `verify_model(OA)` is clean. The four satisfy links are drawn by the engineer in Capella (patching them gives the wrong direction; DEC-0015). With them, every capability would have at least one requirement.
