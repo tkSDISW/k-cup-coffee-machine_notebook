@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 34,
+  "entry_count": 35,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -443,6 +443,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0008-7d3d1857d3274b9e87ea499143b87a5b.md"
+    },
+    {
+      "id": "dec-0018-fcf3c1dae8c3472bace5aad1b7bfbbba",
+      "type": "decision",
+      "timestamp": "2026-11-30T17:13:40Z",
+      "last_updated": "2026-11-30T17:13:40Z",
+      "title": "## Decision: gap requirements accepted in principle; spill containment is sized to one large serving",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0018-fcf3c1dae8c3472bace5aad1b7bfbbba.md"
     }
   ]
 }
