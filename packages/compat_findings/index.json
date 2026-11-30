@@ -266,7 +266,7 @@
       "id": "obs-0020-62e2e06ba9a94e5bbd4c0e555d68afd8",
       "type": "observation",
       "timestamp": "2026-11-30T17:15:12Z",
-      "last_updated": "2026-11-30T17:15:12Z",
+      "last_updated": "2026-11-30T21:28:11Z",
       "title": "## Compat finding 20: `prefix` can be set at creation when adding requirements by patch (confirmation, local commit)",
       "author": "Claude Coffer Maker",
       "contributors": [
