@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 17,
+  "entry_count": 18,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -222,6 +222,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0016-6e34be21098e492987ea466ca197f848.md"
+    },
+    {
+      "id": "obs-0017-1d15a2abec9748e3919a6cdb61a473e7",
+      "type": "observation",
+      "timestamp": "2026-11-30T16:22:28Z",
+      "last_updated": "2026-11-30T16:22:28Z",
+      "title": "## Compat finding 17: reading back operational processes, capability mappings and a much larger link set (confirmation,",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0017-1d15a2abec9748e3919a6cdb61a473e7.md"
     }
   ]
 }
