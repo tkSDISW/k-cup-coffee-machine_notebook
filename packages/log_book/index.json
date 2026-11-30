@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 32,
+  "entry_count": 33,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -417,6 +417,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0016-d3702a23a6974549bc1a8b7593f86a04.md"
+    },
+    {
+      "id": "dec-0017-a262553ac483441e8e7069fc3bcba14d",
+      "type": "decision",
+      "timestamp": "2026-11-30T16:22:18Z",
+      "last_updated": "2026-11-30T16:22:18Z",
+      "title": "## Decision: operational processes built by the engineer, capabilities mapped to them, with changes to NOTE-0007",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0017-a262553ac483441e8e7069fc3bcba14d.md"
     }
   ]
 }
