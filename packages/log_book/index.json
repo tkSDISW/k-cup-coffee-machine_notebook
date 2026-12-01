@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 52,
+  "entry_count": 53,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -677,6 +677,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0026-6914b5b3a4254f77aed89af33acd70b3.md"
+    },
+    {
+      "id": "note-0015-1cc6e15e90594372a97e26243ab722cb",
+      "type": "note",
+      "timestamp": "2026-12-01T14:23:37Z",
+      "last_updated": "2026-12-01T14:23:37Z",
+      "title": "## QAS-7 Safe everyday use: scenario, requirements, properties and proposed values",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0015-1cc6e15e90594372a97e26243ab722cb.md"
     }
   ]
 }
