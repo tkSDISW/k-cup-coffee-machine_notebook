@@ -331,7 +331,7 @@
       "id": "obs-0024-e5a32ecaea8f43c593332c1d1acac04c",
       "type": "observation",
       "timestamp": "2026-12-01T12:29:30Z",
-      "last_updated": "2026-12-01T12:29:30Z",
+      "last_updated": "2026-12-01T12:32:21Z",
       "title": "## Compat finding 24: creating property value groups on functional chains by patch works as documented (confirmation,",
       "author": "Claude Coffer Maker",
       "contributors": [
