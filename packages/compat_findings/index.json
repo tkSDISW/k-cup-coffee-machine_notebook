@@ -357,7 +357,7 @@
       "id": "obs-0026-a5b30ecd126c4f7c9d5df79d0ee5a8c8",
       "type": "observation",
       "timestamp": "2026-12-01T13:06:21Z",
-      "last_updated": "2026-12-01T13:06:21Z",
+      "last_updated": "2026-12-01T13:14:21Z",
       "title": "## Compat finding 26: a requirement-to-requirement link by patch is created as an `InternalRelation`, and the requested",
       "author": "Claude Coffer Maker",
       "contributors": [
