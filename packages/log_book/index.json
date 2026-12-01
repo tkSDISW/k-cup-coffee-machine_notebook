@@ -513,7 +513,7 @@
       "id": "obs-0009-a1a2116f8ab84432a9b53d5de96da8bd",
       "type": "observation",
       "timestamp": "2026-12-01T02:16:07Z",
-      "last_updated": "2026-12-01T02:22:29Z",
+      "last_updated": "2026-12-01T02:26:43Z",
       "title": "## Sync check: requirement links at Operational Analysis and System Analysis (model commit `f6123df`)",
       "author": "Claude Coffer Maker",
       "contributors": [
