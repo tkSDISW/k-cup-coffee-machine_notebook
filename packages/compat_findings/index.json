@@ -383,7 +383,7 @@
       "id": "obs-0028-42357bc83fe24b0986800d1985552c66",
       "type": "observation",
       "timestamp": "2026-12-01T14:12:55Z",
-      "last_updated": "2026-12-01T14:12:55Z",
+      "last_updated": "2026-12-01T14:16:34Z",
       "title": "## Compat finding 28: `pull_model_changes` reports \"diverged\" as documented when both sides have new commits",
       "author": "Claude Coffer Maker",
       "contributors": [
