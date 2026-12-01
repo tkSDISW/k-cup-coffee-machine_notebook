@@ -370,7 +370,7 @@
       "id": "obs-0027-4e0d2b00ff084e4b913a2ba326abfc7e",
       "type": "observation",
       "timestamp": "2026-12-01T13:34:33Z",
-      "last_updated": "2026-12-01T13:34:33Z",
+      "last_updated": "2026-12-01T13:42:55Z",
       "title": "## Compat finding 27: a number cannot be set on a text property value; text values and an extra property can (local",
       "author": "Claude Coffer Maker",
       "contributors": [
