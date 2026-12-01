@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 45,
+  "entry_count": 46,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -586,6 +586,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0010-a093e52a9e1541a09eeeed086700ef0b.md"
+    },
+    {
+      "id": "note-0011-d99cff2917214bd894811b4fa49898fd",
+      "type": "note",
+      "timestamp": "2026-12-01T12:29:21Z",
+      "last_updated": "2026-12-01T12:29:21Z",
+      "title": "## Pilot specification: QAS-1 cycle time and QAS-5 spill containment (scenario wording, individual requirements,",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0011-d99cff2917214bd894811b4fa49898fd.md"
     }
   ]
 }
