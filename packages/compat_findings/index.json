@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 22,
+  "entry_count": 23,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -287,6 +287,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0021-2b59813d0622418faf6618c2dc556336.md"
+    },
+    {
+      "id": "obs-0022-9087931c79ce4792be2fc95644b8a704",
+      "type": "observation",
+      "timestamp": "2026-12-01T01:59:32Z",
+      "last_updated": "2026-12-01T01:59:32Z",
+      "title": "## Compat finding 22: creating a requirement link from the capability's side is refused in three shapes; a",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0022-9087931c79ce4792be2fc95644b8a704.md"
     }
   ]
 }
