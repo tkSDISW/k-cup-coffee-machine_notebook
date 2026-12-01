@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 24,
+  "entry_count": 25,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -313,6 +313,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0002-9ab26d63b4894413b91e2584d2eabf15.md"
+    },
+    {
+      "id": "obs-0023-c8474d9b0a6a48468fb034f3765d8b55",
+      "type": "observation",
+      "timestamp": "2026-12-01T02:32:56Z",
+      "last_updated": "2026-12-01T02:32:56Z",
+      "title": "## Compat finding 23: reading back a whole transitioned System Analysis (confirmation, with notes on size and gaps in",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0023-c8474d9b0a6a48468fb034f3765d8b55.md"
     }
   ]
 }
