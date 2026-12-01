@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 41,
+  "entry_count": 42,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -534,6 +534,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0010-02036353bf494d9d9f6f2b6a4b3c5b60.md"
+    },
+    {
+      "id": "note-0009-342558705139441c90ed3a965f64fe45",
+      "type": "note",
+      "timestamp": "2026-12-01T02:32:45Z",
+      "last_updated": "2026-12-01T02:32:45Z",
+      "title": "## Paper review at System Analysis (Bonnet, Voirin and Navas, 2019; checklist from DEC-0010)",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0009-342558705139441c90ed3a965f64fe45.md"
     }
   ]
 }
