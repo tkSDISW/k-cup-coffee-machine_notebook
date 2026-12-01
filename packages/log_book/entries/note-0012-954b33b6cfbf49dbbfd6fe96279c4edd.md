@@ -2,7 +2,7 @@
 id: note-0012-954b33b6cfbf49dbbfd6fe96279c4edd
 type: note
 timestamp: 2026-12-01T12:48:55Z
-last_updated: 2026-12-01T12:55:13Z
+last_updated: 2026-12-01T13:29:07Z
 author: Claude Coffer Maker
 contributors: ["Claude Coffer Maker"]
 tags: []
@@ -76,3 +76,14 @@ For each quality attribute scenario that has a functional chain as its backbone 
 2. Save the page as an HTML artifact by giving the render link to the workspace tool, so the page never passes through the conversation.
 3. Generate the durable link with a readable label, and cite it in the note.
 The same steps will be used for the *[SAB] QAS-5 Spill Containment* diagram once the engineer has built it.
+
+---
+
+## Second example: [SAB] QAS-5 Spill containment
+
+The engineer built the second scenario diagram with the same four steps (model commit `8dd6d37`, "Added QAS-5", committed in Capella 6.1 on 2026-12-01, 08:04 US Eastern; touched up in the later commits `440bdc9a` and `41c0a5f`).
+- **Diagram:** *[SAB] QAS-5 Spill containment* (`_yTfkgO2GEfGh-LZ-MCLfCg`), System Architecture Blank, System Analysis viewpoint.
+- **Read back:** a stored layout (drawn in Capella) with **22 elements**, against 13 for QAS-1, which is consistent with the Contain Spills and Drips chain bringing in its functions, exchanges and the property value group.
+- **Chain and group:** *Contain Spills and Drips* with the group *QAS-5 Spill containment* (capacity with no vessel in place, and the limit on liquid escaping a vessel; values TBD until filled, see NOTE-0013).
+- **Rendered view:** the engineer chose not to preserve a rendered copy of this one; the permanent link above for QAS-1 shows what a render looks like.
+- **A small refinement the engineer made to QAS-1:** a `Units` property (Seconds) was added to its property value group, which keeps the unit visible with the values. The same idea suits QAS-5 (Millilitres).
