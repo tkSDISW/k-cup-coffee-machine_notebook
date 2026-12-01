@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 29,
+  "entry_count": 30,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -378,6 +378,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0027-4e0d2b00ff084e4b913a2ba326abfc7e.md"
+    },
+    {
+      "id": "obs-0028-42357bc83fe24b0986800d1985552c66",
+      "type": "observation",
+      "timestamp": "2026-12-01T14:12:55Z",
+      "last_updated": "2026-12-01T14:12:55Z",
+      "title": "## Compat finding 28: `pull_model_changes` reports \"diverged\" as documented when both sides have new commits",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0028-42357bc83fe24b0986800d1985552c66.md"
     }
   ]
 }
