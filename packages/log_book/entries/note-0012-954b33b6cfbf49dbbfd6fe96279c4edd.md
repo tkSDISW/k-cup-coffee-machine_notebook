@@ -2,7 +2,7 @@
 id: note-0012-954b33b6cfbf49dbbfd6fe96279c4edd
 type: note
 timestamp: 2026-12-01T12:48:55Z
-last_updated: 2026-12-01T13:29:07Z
+last_updated: 2026-12-01T14:13:01Z
 author: Claude Coffer Maker
 contributors: ["Claude Coffer Maker"]
 tags: []
@@ -87,3 +87,9 @@ The engineer built the second scenario diagram with the same four steps (model c
 - **Chain and group:** *Contain Spills and Drips* with the group *QAS-5 Spill containment* (capacity with no vessel in place, and the limit on liquid escaping a vessel; values TBD until filled, see NOTE-0013).
 - **Rendered view:** the engineer chose not to preserve a rendered copy of this one; the permanent link above for QAS-1 shows what a render looks like.
 - **A small refinement the engineer made to QAS-1:** a `Units` property (Seconds) was added to its property value group, which keeps the unit visible with the values. The same idea suits QAS-5 (Millilitres).
+
+---
+
+## Sequencing rule learned with QAS-6: push before building
+
+For each new scenario, **the agent's model additions (the property value group and the customer requirements) should be pushed before the engineer builds the diagram.** Otherwise the engineer cannot see the group or the requirements in Capella, and the two sides commit independently, which makes the histories diverge (Compat finding 28; model files are not merged automatically). For QAS-6 the engineer's diagram was built while the agent's four commits were still local, so the pull reported "diverged" and the agent's commits had to be reapplied on top of the engineer's version. The order that works: **1.** agent adds the group and requirements and pushes; **2.** engineer pulls and builds the diagram, showing the group's property values; **3.** engineer draws the satisfy links.
