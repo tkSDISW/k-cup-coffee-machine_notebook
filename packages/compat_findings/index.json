@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 21,
+  "entry_count": 22,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -274,6 +274,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0020-62e2e06ba9a94e5bbd4c0e555d68afd8.md"
+    },
+    {
+      "id": "obs-0021-2b59813d0622418faf6618c2dc556336",
+      "type": "observation",
+      "timestamp": "2026-12-01T01:33:41Z",
+      "last_updated": "2026-12-01T01:33:41Z",
+      "title": "## Compat finding 21: adding an interaction to a process's step list by patch is refused; renaming, describing and",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0021-2b59813d0622418faf6618c2dc556336.md"
     }
   ]
 }
