@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 27,
+  "entry_count": 28,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -352,6 +352,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0025-b0a8f08597a141729054f712e3acf270.md"
+    },
+    {
+      "id": "obs-0026-a5b30ecd126c4f7c9d5df79d0ee5a8c8",
+      "type": "observation",
+      "timestamp": "2026-12-01T13:06:21Z",
+      "last_updated": "2026-12-01T13:06:21Z",
+      "title": "## Compat finding 26: a requirement-to-requirement link by patch is created as an `InternalRelation`, and the requested",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0026-a5b30ecd126c4f7c9d5df79d0ee5a8c8.md"
     }
   ]
 }
