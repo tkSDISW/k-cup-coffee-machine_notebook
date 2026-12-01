@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 49,
+  "entry_count": 50,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -638,6 +638,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0013-b0b79dc8f33741b896f88396e9319fa1.md"
+    },
+    {
+      "id": "dec-0025-442dab72748c4a3182ee7d27886bff27",
+      "type": "decision",
+      "timestamp": "2026-12-01T13:34:22Z",
+      "last_updated": "2026-12-01T13:34:22Z",
+      "title": "## Decision: first values for the pilot requirements and the serving temperature limits",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0025-442dab72748c4a3182ee7d27886bff27.md"
     }
   ]
 }
