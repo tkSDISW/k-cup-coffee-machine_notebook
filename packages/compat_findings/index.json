@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 25,
+  "entry_count": 26,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -326,6 +326,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0023-c8474d9b0a6a48468fb034f3765d8b55.md"
+    },
+    {
+      "id": "obs-0024-e5a32ecaea8f43c593332c1d1acac04c",
+      "type": "observation",
+      "timestamp": "2026-12-01T12:29:30Z",
+      "last_updated": "2026-12-01T12:29:30Z",
+      "title": "## Compat finding 24: creating property value groups on functional chains by patch works as documented (confirmation,",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0024-e5a32ecaea8f43c593332c1d1acac04c.md"
     }
   ]
 }
