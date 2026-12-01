@@ -279,7 +279,7 @@
       "id": "obs-0021-2b59813d0622418faf6618c2dc556336",
       "type": "observation",
       "timestamp": "2026-12-01T01:33:41Z",
-      "last_updated": "2026-12-01T01:33:41Z",
+      "last_updated": "2026-12-01T01:34:26Z",
       "title": "## Compat finding 21: adding an interaction to a process's step list by patch is refused; renaming, describing and",
       "author": "Claude Coffer Maker",
       "contributors": [
