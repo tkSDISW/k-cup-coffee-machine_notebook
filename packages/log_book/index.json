@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 47,
+  "entry_count": 48,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -612,6 +612,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0012-954b33b6cfbf49dbbfd6fe96279c4edd.md"
+    },
+    {
+      "id": "dec-0024-8fc41a9977704f64a21bf88a8fbd6991",
+      "type": "decision",
+      "timestamp": "2026-12-01T13:06:11Z",
+      "last_updated": "2026-12-01T13:06:11Z",
+      "title": "## Decision: the seven pilot customer requirements are in the System Analysis module",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0024-8fc41a9977704f64a21bf88a8fbd6991.md"
     }
   ]
 }
