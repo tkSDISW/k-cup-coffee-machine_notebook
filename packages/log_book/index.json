@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 38,
+  "entry_count": 39,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -495,6 +495,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0021-793585ec8f2240519e40ff685e2c8b36.md"
+    },
+    {
+      "id": "dec-0022-5c52b2cd1e16443aa168bfa443697aa1",
+      "type": "decision",
+      "timestamp": "2026-12-01T02:03:05Z",
+      "last_updated": "2026-12-01T02:03:05Z",
+      "title": "## Decision: requirements are linked at System Analysis as well as at Operational Analysis, and kept in sync",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0022-5c52b2cd1e16443aa168bfa443697aa1.md"
     }
   ]
 }
