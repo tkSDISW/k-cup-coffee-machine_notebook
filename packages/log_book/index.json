@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 51,
+  "entry_count": 52,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -664,6 +664,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0014-b74381f3ef5f4be7974ce43ebb30f36f.md"
+    },
+    {
+      "id": "dec-0026-6914b5b3a4254f77aed89af33acd70b3",
+      "type": "decision",
+      "timestamp": "2026-12-01T14:16:28Z",
+      "last_updated": "2026-12-01T14:16:28Z",
+      "title": "## Decision: QAS-6 values confirmed, the OA requirements filled, and the diverged model reconciled",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0026-6914b5b3a4254f77aed89af33acd70b3.md"
     }
   ]
 }
