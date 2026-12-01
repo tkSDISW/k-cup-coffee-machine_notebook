@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 46,
+  "entry_count": 47,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -599,6 +599,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0011-d99cff2917214bd894811b4fa49898fd.md"
+    },
+    {
+      "id": "note-0012-954b33b6cfbf49dbbfd6fe96279c4edd",
+      "type": "note",
+      "timestamp": "2026-12-01T12:48:55Z",
+      "last_updated": "2026-12-01T12:48:55Z",
+      "title": "## Practice: creating a quality attribute scenario (QAS) diagram in Capella",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0012-954b33b6cfbf49dbbfd6fe96279c4edd.md"
     }
   ]
 }
