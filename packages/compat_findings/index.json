@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 26,
+  "entry_count": 27,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -339,6 +339,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0024-e5a32ecaea8f43c593332c1d1acac04c.md"
+    },
+    {
+      "id": "obs-0025-b0a8f08597a141729054f712e3acf270",
+      "type": "observation",
+      "timestamp": "2026-12-01T12:55:24Z",
+      "last_updated": "2026-12-01T12:55:24Z",
+      "title": "## Compat finding 25: possible improvement: a rendered diagram does not show the contents of a property value group;",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0025-b0a8f08597a141729054f712e3acf270.md"
     }
   ]
 }
