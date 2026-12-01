@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 36,
+  "entry_count": 37,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -469,6 +469,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0019-0d736a44c56d4566827ef3aeb12d6f49.md"
+    },
+    {
+      "id": "dec-0020-a59226d73cfc4a39b7e091334fee8f24",
+      "type": "decision",
+      "timestamp": "2026-12-01T01:38:21Z",
+      "last_updated": "2026-12-01T01:38:21Z",
+      "title": "## Decision: System Analysis is populated by Capella's transition from Operational Analysis; the agent reviews",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0020-a59226d73cfc4a39b7e091334fee8f24.md"
     }
   ]
 }
