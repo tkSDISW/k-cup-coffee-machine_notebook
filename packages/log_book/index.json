@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 54,
+  "entry_count": 55,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -703,6 +703,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0027-5b9988bf5df746cdaaab69691afcf9ce.md"
+    },
+    {
+      "id": "note-0016-cedd4c4eca3b4d7ab83f70cb058e7a45",
+      "type": "note",
+      "timestamp": "2026-12-01T18:10:25Z",
+      "last_updated": "2026-12-01T18:10:25Z",
+      "title": "## QAS-2 Serving temperature and QAS-3 Strength: scenarios, requirements, properties and proposed values",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0016-cedd4c4eca3b4d7ab83f70cb058e7a45.md"
     }
   ]
 }
