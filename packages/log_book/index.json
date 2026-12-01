@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 40,
+  "entry_count": 41,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -521,6 +521,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0009-a1a2116f8ab84432a9b53d5de96da8bd.md"
+    },
+    {
+      "id": "obs-0010-02036353bf494d9d9f6f2b6a4b3c5b60",
+      "type": "observation",
+      "timestamp": "2026-12-01T02:32:25Z",
+      "last_updated": "2026-12-01T02:32:25Z",
+      "title": "## System Analysis read-back (model commit `e5b7593`)",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0010-02036353bf494d9d9f6f2b6a4b3c5b60.md"
     }
   ]
 }
