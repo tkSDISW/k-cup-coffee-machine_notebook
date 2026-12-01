@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 48,
+  "entry_count": 49,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -625,6 +625,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0024-8fc41a9977704f64a21bf88a8fbd6991.md"
+    },
+    {
+      "id": "note-0013-b0b79dc8f33741b896f88396e9319fa1",
+      "type": "note",
+      "timestamp": "2026-12-01T13:29:28Z",
+      "last_updated": "2026-12-01T13:29:28Z",
+      "title": "## The TBD values in the pilot System Analysis objects: inventory and first proposals",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0013-b0b79dc8f33741b896f88396e9319fa1.md"
     }
   ]
 }
