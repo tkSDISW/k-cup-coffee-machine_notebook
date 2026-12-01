@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 53,
+  "entry_count": 54,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -690,6 +690,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0015-1cc6e15e90594372a97e26243ab722cb.md"
+    },
+    {
+      "id": "dec-0027-5b9988bf5df746cdaaab69691afcf9ce",
+      "type": "decision",
+      "timestamp": "2026-12-01T14:47:07Z",
+      "last_updated": "2026-12-01T14:47:07Z",
+      "title": "## Decision: touchable surface limit is 48 \u00b0C, and the safety standards are confirmed",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0027-5b9988bf5df746cdaaab69691afcf9ce.md"
     }
   ]
 }
