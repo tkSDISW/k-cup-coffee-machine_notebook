@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 42,
+  "entry_count": 43,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -547,6 +547,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0009-342558705139441c90ed3a965f64fe45.md"
+    },
+    {
+      "id": "obs-0011-258d8e3b03254b1db326306dc61adb48",
+      "type": "observation",
+      "timestamp": "2026-12-01T12:06:51Z",
+      "last_updated": "2026-12-01T12:06:51Z",
+      "title": "## Reference: \"Using ARCADIA Constructs to Create Quality Attribute Scenarios\" (post provided by the engineer)",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0011-258d8e3b03254b1db326306dc61adb48.md"
     }
   ]
 }
