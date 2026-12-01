@@ -500,7 +500,7 @@
       "id": "dec-0022-5c52b2cd1e16443aa168bfa443697aa1",
       "type": "decision",
       "timestamp": "2026-12-01T02:03:05Z",
-      "last_updated": "2026-12-01T02:03:05Z",
+      "last_updated": "2026-12-01T02:26:48Z",
       "title": "## Decision: requirements are linked at System Analysis as well as at Operational Analysis, and kept in sync",
       "author": "Claude Coffer Maker",
       "contributors": [
