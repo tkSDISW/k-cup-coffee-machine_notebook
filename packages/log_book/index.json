@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 55,
+  "entry_count": 56,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -716,6 +716,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0016-cedd4c4eca3b4d7ab83f70cb058e7a45.md"
+    },
+    {
+      "id": "dec-0028-f323c32d46c143c29f632822c0986a83",
+      "type": "decision",
+      "timestamp": "2026-12-01T18:30:33Z",
+      "last_updated": "2026-12-01T18:30:33Z",
+      "title": "## Decision: the QAS-2 and QAS-3 values are accepted, and both diagrams are built",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0028-f323c32d46c143c29f632822c0986a83.md"
     }
   ]
 }
