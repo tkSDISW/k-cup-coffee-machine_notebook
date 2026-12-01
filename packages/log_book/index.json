@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 50,
+  "entry_count": 51,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -651,6 +651,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0025-442dab72748c4a3182ee7d27886bff27.md"
+    },
+    {
+      "id": "note-0014-b74381f3ef5f4be7974ce43ebb30f36f",
+      "type": "note",
+      "timestamp": "2026-12-01T13:47:42Z",
+      "last_updated": "2026-12-01T13:47:42Z",
+      "title": "## QAS-6 Clearing effort: scenario, requirements, properties and proposed values",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0014-b74381f3ef5f4be7974ce43ebb30f36f.md"
     }
   ]
 }
