@@ -2,7 +2,7 @@
 id: note-0012-954b33b6cfbf49dbbfd6fe96279c4edd
 type: note
 timestamp: 2026-12-01T12:48:55Z
-last_updated: 2026-12-01T12:48:55Z
+last_updated: 2026-12-01T12:55:13Z
 author: Claude Coffer Maker
 contributors: ["Claude Coffer Maker"]
 tags: []
@@ -51,3 +51,28 @@ For each quality attribute scenario that has a functional chain as its backbone 
 ### Notes
 - Use the same name pattern for every scenario, so the diagrams list in order and each matches its group: *[SAB] QAS-5 Spill Containment* next.
 - If values change from text to numbers later, the diagram follows the group; nothing on the picture needs re-entering.
+
+---
+
+## The rendered view of the first scenario diagram, preserved
+
+**Permanent link (does not expire):** [[SAB] QAS-1 Cycle Time, rendered view, model commit b8423dc](https://app.cartenza.ai/viewer?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJjYjBjN2Q4NS02ZTBiLTRlZGQtOTFmOC01M2U1MGY3ZWI1YTIiLCJleHAiOjE3OTYxMzE0ODMsImFpZCI6IjE5ZDI5ODhmLTc1MGItNGY3Mi04YjI2LTJjNDQwZDg2ZmY4ZSJ9.6JN2v0vVWL74Hl7CFNHT2aTqxJwv4wlqxUblD4QA3gw&package=capella_views&artifact=c1dad947-20b8-4367-8432-45f4ab4456b3&repo_url=https%3A%2F%2Fgithub.com%2FtkSDISW%2Fk-cup-coffee-machine_notebook&branch=workspace%2Fcapella-views-2026-12-01)
+
+**Where it is kept:** as an HTML artifact in the package `capella_views` on the notebook repository's branch `workspace/capella-views-2026-12-01` (file `_xUNZIO2DEfGh-LZ-MCLfCg__diagram__b8423dc.html`), drawn from model commit `b8423dc`. The notebook's main branch is untouched. The render tool's own link expires after about four hours; this one is a signed pointer to the stored page.
+
+**What the engineer saw** (from a screenshot of the rendered page)
+- The diagram draws as expected in the main: swimlanes for the Coffee Drinker (with the actor icon), the System and Utilities Supply; the chain's functions inside them; the chain's exchanges as highlighted lines with their names; and an element table below the picture.
+- **The property value group is drawn as a plain box titled "QAS-1 Cycle time", with no property names or values in it,** so the measure and the thresholds are not visible in the render.
+- Dashed lines run from the box to the elements the group applies to, with the group's name and the chain's name repeated along them. In the crowded System lane the lines and labels overlap and are hard to read.
+- Whether the overlap in the System lane comes from the stored layout (which was copied from another diagram) or from the renderer cannot be told from the render alone.
+
+**What this means for the practice (step 4, "show the property values")**
+- In Capella the engineer sets what is shown. **The rendered view is not a reliable way to review the property values**; read them from the model instead (the property value group on the chain), as in NOTE-0011.
+- The picture is useful for the structure of the scenario (who does what, in which lane, with which exchanges).
+- Logged as a possible improvement for the tool maintainer: Compat finding 25.
+
+**How a view is preserved (for next time)**
+1. Render it (`render_diagram_view`).
+2. Save the page as an HTML artifact by giving the render link to the workspace tool, so the page never passes through the conversation.
+3. Generate the durable link with a readable label, and cite it in the note.
+The same steps will be used for the *[SAB] QAS-5 Spill Containment* diagram once the engineer has built it.
