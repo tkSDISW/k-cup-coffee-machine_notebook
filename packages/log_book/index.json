@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 56,
+  "entry_count": 57,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -729,6 +729,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0028-f323c32d46c143c29f632822c0986a83.md"
+    },
+    {
+      "id": "note-0017-2a7b4141c60b43b5960cbb293d71253e",
+      "type": "note",
+      "timestamp": "2026-12-01T18:36:38Z",
+      "last_updated": "2026-12-01T18:36:38Z",
+      "title": "## QAS-4 Variety and QAS-8 Operating conditions: scenarios, requirements, properties and proposed values",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0017-2a7b4141c60b43b5960cbb293d71253e.md"
     }
   ]
 }
