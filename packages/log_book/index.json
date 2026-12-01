@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 37,
+  "entry_count": 38,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -482,6 +482,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0020-a59226d73cfc4a39b7e091334fee8f24.md"
+    },
+    {
+      "id": "dec-0021-793585ec8f2240519e40ff685e2c8b36",
+      "type": "decision",
+      "timestamp": "2026-12-01T01:59:22Z",
+      "last_updated": "2026-12-01T01:59:22Z",
+      "title": "## Checkpoint: Operational Analysis transitioned to System Analysis; requirement links are not carried over",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0021-793585ec8f2240519e40ff685e2c8b36.md"
     }
   ]
 }
