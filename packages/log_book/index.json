@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 44,
+  "entry_count": 45,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -573,6 +573,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0023-a17f86936d8d4afa99c296752de0cb18.md"
+    },
+    {
+      "id": "note-0010-a093e52a9e1541a09eeeed086700ef0b",
+      "type": "note",
+      "timestamp": "2026-12-01T12:07:21Z",
+      "last_updated": "2026-12-01T12:07:21Z",
+      "title": "## DRAFT: quality attribute scenarios for the coffee-making system (for tuning before anything is added to the model)",
+      "author": "Claude Coffer Maker",
+      "contributors": [
+        "Claude Coffer Maker"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0010-a093e52a9e1541a09eeeed086700ef0b.md"
     }
   ]
 }
