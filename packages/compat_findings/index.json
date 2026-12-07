@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 32,
+  "entry_count": 33,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -417,6 +417,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0030-96e65d33eff9480894dea125dbeb00dc.md"
+    },
+    {
+      "id": "obs-0031-58bfc9b0ccd340fd853e7bff7fdb0b83",
+      "type": "observation",
+      "timestamp": "2026-12-07T19:32:39Z",
+      "last_updated": "2026-12-07T19:32:39Z",
+      "title": "## Compat finding 31: creating a group and its requirements in one patch, then their links in a second, worked for four",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0031-58bfc9b0ccd340fd853e7bff7fdb0b83.md"
     }
   ]
 }
