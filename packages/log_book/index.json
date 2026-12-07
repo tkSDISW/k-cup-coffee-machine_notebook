@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 57,
+  "entry_count": 58,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -742,6 +742,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0017-2a7b4141c60b43b5960cbb293d71253e.md"
+    },
+    {
+      "id": "note-0018-780d898568ef4b9097a9757eb1362671",
+      "type": "note",
+      "timestamp": "2026-12-07T17:50:03Z",
+      "last_updated": "2026-12-07T17:50:03Z",
+      "title": "## QAS-9 Waste: scenario, requirements, properties and proposed values",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0018-780d898568ef4b9097a9757eb1362671.md"
     }
   ]
 }
