@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 60,
+  "entry_count": 61,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -781,6 +781,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0020-3efa943bf7834e7dadb8c4695b0fc9a6.md"
+    },
+    {
+      "id": "note-0021-cacca58f3a9049feb7b06f6d232971af",
+      "type": "note",
+      "timestamp": "2026-12-07T19:01:02Z",
+      "last_updated": "2026-12-07T19:01:02Z",
+      "title": "## QAS-12 Consumables: scenario, requirement, properties and proposed values (last of the twelve drafted scenarios)",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0021-cacca58f3a9049feb7b06f6d232971af.md"
     }
   ]
 }
