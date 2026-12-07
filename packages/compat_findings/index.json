@@ -422,7 +422,7 @@
       "id": "obs-0031-58bfc9b0ccd340fd853e7bff7fdb0b83",
       "type": "observation",
       "timestamp": "2026-12-07T19:32:39Z",
-      "last_updated": "2026-12-07T19:32:39Z",
+      "last_updated": "2026-12-07T19:33:02Z",
       "title": "## Compat finding 31: creating a group and its requirements in one patch, then their links in a second, worked for four",
       "author": "Tony Komar",
       "contributors": [

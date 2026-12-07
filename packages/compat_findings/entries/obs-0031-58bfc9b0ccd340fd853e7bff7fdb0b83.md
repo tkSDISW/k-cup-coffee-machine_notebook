@@ -2,7 +2,7 @@
 id: obs-0031-58bfc9b0ccd340fd853e7bff7fdb0b83
 type: observation
 timestamp: 2026-12-07T19:32:39Z
-last_updated: 2026-12-07T19:32:39Z
+last_updated: 2026-12-07T19:33:02Z
 author: Tony Komar
 contributors: ["Tony Komar"]
 tags: []
@@ -24,7 +24,7 @@ tags: []
    - 7 OA requirement texts changed by `set: text:` (UR-G-01 to UR-G-07).
    - 9 accepted patches, 1 refused (Compat finding 29), 4 pushes, all `ok`. `verify_model` returned no findings for SA and OA after each batch.
 4. **Why two patches:** the new requirements have no UUIDs until they exist, and the tools do not return the UUIDs of created elements, so a look-up by name sits between the patches. The `promise_id:` / `!promise` forward reference described in the tool's description was **not tried** for the relation's parent, so a single patch may be possible; this is untested rather than known to fail.
-5. **Long text:** descriptions of about 700 characters, a degree sign (`°C`) and a `+`-free ASCII text were all stored and read back intact in the same way as in Compat finding 27.
+5. **Long text and special characters:** requirement descriptions of several hundred characters, and texts with a degree sign (`20 °C`), were stored and read back intact, as in Compat finding 27.
 6. **Reproduction:** the patches above, in order, on any requirement module and any functional chain.
 7. **Scope:** none observed.
 8. **Tool version or build:** not known (open item in DEC-0007).
