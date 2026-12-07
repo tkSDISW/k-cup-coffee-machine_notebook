@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 34,
+  "entry_count": 35,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -443,6 +443,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0032-95bbd7504ad64f719ea7fc6736027717.md"
+    },
+    {
+      "id": "obs-0033-dafd81559d8941e5b3c93278ad8ead8d",
+      "type": "observation",
+      "timestamp": "2026-12-07T19:32:53Z",
+      "last_updated": "2026-12-07T19:32:53Z",
+      "title": "## Compat finding 33: `read_entry` on the knowledge repository needs the full entry id with its suffix; the short id",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0033-dafd81559d8941e5b3c93278ad8ead8d.md"
     }
   ]
 }
