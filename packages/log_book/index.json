@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 59,
+  "entry_count": 60,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -768,6 +768,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0019-7176f710ca9449aa96023a0d1c8566c2.md"
+    },
+    {
+      "id": "note-0020-3efa943bf7834e7dadb8c4695b0fc9a6",
+      "type": "note",
+      "timestamp": "2026-12-07T18:58:19Z",
+      "last_updated": "2026-12-07T18:58:19Z",
+      "title": "## QAS-11 Water: scenario, requirements, properties and proposed values; QAS-9 group aligned to the pattern",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0020-3efa943bf7834e7dadb8c4695b0fc9a6.md"
     }
   ]
 }
