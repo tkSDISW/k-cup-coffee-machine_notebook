@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 35,
+  "entry_count": 36,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -457,6 +457,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0033-dafd81559d8941e5b3c93278ad8ead8d.md"
+    },
+    {
+      "id": "obs-0034-ac6b5a61267c40e5a1e28161a2a335dd",
+      "type": "observation",
+      "timestamp": "2026-12-07T19:48:53Z",
+      "last_updated": "2026-12-07T19:48:53Z",
+      "title": "## Compat finding 34: the name of a requirement link is stored in its Long name field, which the read-back does not",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0034-ac6b5a61267c40e5a1e28161a2a335dd.md"
     }
   ]
 }
