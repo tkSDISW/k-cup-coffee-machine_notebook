@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 30,
+  "entry_count": 31,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -391,6 +391,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0028-42357bc83fe24b0986800d1985552c66.md"
+    },
+    {
+      "id": "obs-0029-5b39e94ae4274ad2af8c8fad47e23dc5",
+      "type": "observation",
+      "timestamp": "2026-12-07T19:32:22Z",
+      "last_updated": "2026-12-07T19:32:22Z",
+      "title": "## Compat finding 29: a `set:` entry written as `- !uuid <id>:` with `set:` under it is refused with the bare message",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0029-5b39e94ae4274ad2af8c8fad47e23dc5.md"
     }
   ]
 }
