@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 58,
+  "entry_count": 59,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -755,6 +755,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0018-780d898568ef4b9097a9757eb1362671.md"
+    },
+    {
+      "id": "note-0019-7176f710ca9449aa96023a0d1c8566c2",
+      "type": "note",
+      "timestamp": "2026-12-07T18:40:35Z",
+      "last_updated": "2026-12-07T18:40:35Z",
+      "title": "## QAS-10 Energy: scenario, requirements, properties and proposed values",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0019-7176f710ca9449aa96023a0d1c8566c2.md"
     }
   ]
 }
