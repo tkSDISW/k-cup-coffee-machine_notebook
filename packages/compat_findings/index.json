@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 33,
+  "entry_count": 34,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -430,6 +430,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0031-58bfc9b0ccd340fd853e7bff7fdb0b83.md"
+    },
+    {
+      "id": "obs-0032-95bbd7504ad64f719ea7fc6736027717",
+      "type": "observation",
+      "timestamp": "2026-12-07T19:32:47Z",
+      "last_updated": "2026-12-07T19:32:47Z",
+      "title": "## Compat finding 32: pulling the engineer's Capella 6.1 commits works every time when the agent has pushed first; the",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0032-95bbd7504ad64f719ea7fc6736027717.md"
     }
   ]
 }
