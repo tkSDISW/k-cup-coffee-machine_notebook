@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 65,
+  "entry_count": 66,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -846,6 +846,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0013-43db509190ed4c1388065a6bb0104451.md"
+    },
+    {
+      "id": "dec-0031-341f86432bfc4dc3b7176de246ab4bcb",
+      "type": "decision",
+      "timestamp": "2026-12-08T11:53:55Z",
+      "last_updated": "2026-12-08T11:53:55Z",
+      "title": "## Decision: decompose a function only when it must be allocated to more than one component, and allocate only the",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0031-341f86432bfc4dc3b7176de246ab4bcb.md"
     }
   ]
 }
