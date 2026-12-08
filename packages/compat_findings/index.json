@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 36,
+  "entry_count": 37,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -471,6 +471,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0034-ac6b5a61267c40e5a1e28161a2a335dd.md"
+    },
+    {
+      "id": "obs-0035-fec0f7fbc64c4102aca473d160a16beb",
+      "type": "observation",
+      "timestamp": "2026-12-08T01:50:39Z",
+      "last_updated": "2026-12-08T01:50:39Z",
+      "title": "## Compat finding 35: system functions can be created under the root function and allocated to a system component by",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0035-fec0f7fbc64c4102aca473d160a16beb.md"
     }
   ]
 }
