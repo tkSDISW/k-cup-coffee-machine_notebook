@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 62,
+  "entry_count": 63,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -807,6 +807,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0029-7cd46817f8704fdfae93237ae7dcbb9c.md"
+    },
+    {
+      "id": "dec-0030-706e85b128c248eb885da01bcca0e771",
+      "type": "decision",
+      "timestamp": "2026-12-08T01:50:33Z",
+      "last_updated": "2026-12-08T01:50:33Z",
+      "title": "## Decision: three system functions are added for descaling, ahead of the Logical Architecture transition",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0030-706e85b128c248eb885da01bcca0e771.md"
     }
   ]
 }
