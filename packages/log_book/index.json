@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 61,
+  "entry_count": 62,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -794,6 +794,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0021-cacca58f3a9049feb7b06f6d232971af.md"
+    },
+    {
+      "id": "dec-0029-7cd46817f8704fdfae93237ae7dcbb9c",
+      "type": "decision",
+      "timestamp": "2026-12-08T01:45:38Z",
+      "last_updated": "2026-12-08T01:45:38Z",
+      "title": "## Decision (for review): the Logical Architecture starts from nine logical components",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0029-7cd46817f8704fdfae93237ae7dcbb9c.md"
     }
   ]
 }
