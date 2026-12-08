@@ -825,7 +825,7 @@
       "id": "obs-0012-0120706a354f4f74a96f2e76afdce123",
       "type": "observation",
       "timestamp": "2026-12-08T02:01:31Z",
-      "last_updated": "2026-12-08T02:01:31Z",
+      "last_updated": "2026-12-08T02:13:09Z",
       "title": "## Review of the descaling exchanges (model commit `e6e5ddb`, cleaned in `393d0d3b`)",
       "author": "Tony Komar",
       "contributors": [
