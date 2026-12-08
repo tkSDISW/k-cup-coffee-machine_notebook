@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 64,
+  "entry_count": 65,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -833,6 +833,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0012-0120706a354f4f74a96f2e76afdce123.md"
+    },
+    {
+      "id": "obs-0013-43db509190ed4c1388065a6bb0104451",
+      "type": "observation",
+      "timestamp": "2026-12-08T11:46:26Z",
+      "last_updated": "2026-12-08T11:46:26Z",
+      "title": "## Logical Architecture read-back after the transition (model commit `2a41dca`)",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0013-43db509190ed4c1388065a6bb0104451.md"
     }
   ]
 }
