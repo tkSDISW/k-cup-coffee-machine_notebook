@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 37,
+  "entry_count": 38,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -484,6 +484,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0035-fec0f7fbc64c4102aca473d160a16beb.md"
+    },
+    {
+      "id": "obs-0036-4818b981c8ce4c958c2cbb41f91ec59a",
+      "type": "observation",
+      "timestamp": "2026-12-08T02:09:12Z",
+      "last_updated": "2026-12-08T02:09:12Z",
+      "title": "## Compat finding 36: an exchange item can be created by patch and allocated to a functional exchange; ports and",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0036-4818b981c8ce4c958c2cbb41f91ec59a.md"
     }
   ]
 }
