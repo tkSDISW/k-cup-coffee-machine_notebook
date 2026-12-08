@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 63,
+  "entry_count": 64,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -820,6 +820,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0030-706e85b128c248eb885da01bcca0e771.md"
+    },
+    {
+      "id": "obs-0012-0120706a354f4f74a96f2e76afdce123",
+      "type": "observation",
+      "timestamp": "2026-12-08T02:01:31Z",
+      "last_updated": "2026-12-08T02:01:31Z",
+      "title": "## Review of the descaling exchanges (model commit `e6e5ddb`, cleaned in `393d0d3b`)",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0012-0120706a354f4f74a96f2e76afdce123.md"
     }
   ]
 }
