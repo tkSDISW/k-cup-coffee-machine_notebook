@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 68,
+  "entry_count": 69,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -885,6 +885,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0033-14b8a99c48e943e1a1226a051dafb23b.md"
+    },
+    {
+      "id": "dec-0034-c169bef4d4ce4195b0e8821bd0008a2f",
+      "type": "decision",
+      "timestamp": "2026-12-14T19:16:40Z",
+      "last_updated": "2026-12-14T19:16:40Z",
+      "title": "## Decision: component exchanges start with the hot-water chain",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0034-c169bef4d4ce4195b0e8821bd0008a2f.md"
     }
   ]
 }
