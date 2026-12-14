@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 66,
+  "entry_count": 67,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -859,6 +859,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0031-341f86432bfc4dc3b7176de246ab4bcb.md"
+    },
+    {
+      "id": "dec-0032-1b38862972a644cc9bcea45097766768",
+      "type": "decision",
+      "timestamp": "2026-12-14T17:05:33Z",
+      "last_updated": "2026-12-14T17:05:33Z",
+      "title": "## Decision: Condition the water and Operate Safely are decomposed so the empty components have functions",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0032-1b38862972a644cc9bcea45097766768.md"
     }
   ]
 }
