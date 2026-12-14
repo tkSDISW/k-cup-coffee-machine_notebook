@@ -864,7 +864,7 @@
       "id": "dec-0032-1b38862972a644cc9bcea45097766768",
       "type": "decision",
       "timestamp": "2026-12-14T17:05:33Z",
-      "last_updated": "2026-12-14T17:05:33Z",
+      "last_updated": "2026-12-14T17:42:47Z",
       "title": "## Decision: Condition the water and Operate Safely are decomposed so the empty components have functions",
       "author": "Tony Komar",
       "contributors": [
