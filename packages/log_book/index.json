@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 69,
+  "entry_count": 70,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -898,6 +898,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0034-c169bef4d4ce4195b0e8821bd0008a2f.md"
+    },
+    {
+      "id": "dec-0035-e7c143e14aa648afa8a2761a80d2ab6f",
+      "type": "decision",
+      "timestamp": "2026-12-14T19:47:43Z",
+      "last_updated": "2026-12-14T19:47:43Z",
+      "title": "## Decision: component exchanges for the human interfaces (H prefix)",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0035-e7c143e14aa648afa8a2761a80d2ab6f.md"
     }
   ]
 }
