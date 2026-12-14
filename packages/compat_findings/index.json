@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 38,
+  "entry_count": 39,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -497,6 +497,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0036-4818b981c8ce4c958c2cbb41f91ec59a.md"
+    },
+    {
+      "id": "obs-0037-e982b8d4b9b947d5824c2e2c4209f994",
+      "type": "observation",
+      "timestamp": "2026-12-14T17:40:39Z",
+      "last_updated": "2026-12-14T17:40:39Z",
+      "title": "## Observation: clearing and re-adding a component's allocations by patch produces a model that Capella cannot reopen",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0037-e982b8d4b9b947d5824c2e2c4209f994.md"
     }
   ]
 }
