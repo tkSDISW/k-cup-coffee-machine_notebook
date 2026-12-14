@@ -515,7 +515,7 @@
       "id": "obs-0038-07366a2548e84d47850819e6f0c3d82f",
       "type": "observation",
       "timestamp": "2026-12-14T19:16:45Z",
-      "last_updated": "2026-12-14T19:16:45Z",
+      "last_updated": "2026-12-14T19:24:24Z",
       "title": "## Observation: component ports, component exchanges and allocation of functional exchanges can be created by patch",
       "author": "Tony Komar",
       "contributors": [
