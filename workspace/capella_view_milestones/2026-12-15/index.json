@@ -5,5 +5,13 @@
   "branch": "main",
   "created_at": "2026-12-15T18:41:29Z",
   "engineer": "Tony Komar",
-  "outputs": []
+  "outputs": [
+    {
+      "name": "_LOxWAPiuEfGUf8mZRcmpyg__diagram__45f4719.html",
+      "type": "html",
+      "artifact_id": "d028d48d-da10-466b-8c43-0b1f859d6920",
+      "package": "capella_views",
+      "written_at": "2026-12-15T18:41:34Z"
+    }
+  ]
 }
