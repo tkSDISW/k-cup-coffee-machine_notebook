@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 73,
+  "entry_count": 74,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -950,6 +950,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0022-c9ead14318b846d1a3220e8abc63274d.md"
+    },
+    {
+      "id": "dec-0038-d4d8ace6065542af8bc988943f1967fe",
+      "type": "decision",
+      "timestamp": "2026-12-15T13:52:37Z",
+      "last_updated": "2026-12-15T13:52:37Z",
+      "title": "DEC-0038. Component exchanges among Operator Interface, Brew Controller, Power Management, Water Heater, Water",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0038-d4d8ace6065542af8bc988943f1967fe.md"
     }
   ]
 }
