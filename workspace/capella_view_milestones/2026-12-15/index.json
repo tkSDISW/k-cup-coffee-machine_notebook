@@ -3,15 +3,7 @@
   "mode": "folder",
   "workspace_id": "capella_view_milestones/2026-12-15",
   "branch": "main",
-  "created_at": "2026-12-15T13:41:56Z",
+  "created_at": "2026-12-15T18:41:29Z",
   "engineer": "Tony Komar",
-  "outputs": [
-    {
-      "name": "_sEfXoPgmEfGxtcyeK2XvgA__diagram__e247edb.html",
-      "type": "html",
-      "artifact_id": "09697462-f8cf-4afc-bbb2-fdf667856dc7",
-      "package": "capella_views",
-      "written_at": "2026-12-15T13:42:00Z"
-    }
-  ]
+  "outputs": []
 }
