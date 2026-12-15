@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 75,
+  "entry_count": 76,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -976,6 +976,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0039-19e02cc906164e5a84da411f871bb544.md"
+    },
+    {
+      "id": "note-0023-d67e5059615f4275a0711d851f6ca339",
+      "type": "note",
+      "timestamp": "2026-12-15T16:55:03Z",
+      "last_updated": "2026-12-15T16:55:03Z",
+      "title": "NOTE-0023. Validation rule REQ_Relation_01 disabled in the Capella UI.",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0023-d67e5059615f4275a0711d851f6ca339.md"
     }
   ]
 }
