@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 76,
+  "entry_count": 77,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -989,6 +989,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0023-d67e5059615f4275a0711d851f6ca339.md"
+    },
+    {
+      "id": "dec-0040-0638c0c95b2245e0b7cd363a8046fa12",
+      "type": "decision",
+      "timestamp": "2026-12-15T18:10:21Z",
+      "last_updated": "2026-12-15T18:10:21Z",
+      "title": "DEC-0040. Component exchanges for the supporting chains, one type per exchange.",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0040-0638c0c95b2245e0b7cd363a8046fa12.md"
     }
   ]
 }
