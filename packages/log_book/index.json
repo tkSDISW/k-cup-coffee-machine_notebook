@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 74,
+  "entry_count": 75,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -963,6 +963,19 @@
       ],
       "tags": [],
       "file_path": "entries/dec-0038-d4d8ace6065542af8bc988943f1967fe.md"
+    },
+    {
+      "id": "dec-0039-19e02cc906164e5a84da411f871bb544",
+      "type": "decision",
+      "timestamp": "2026-12-15T15:59:31Z",
+      "last_updated": "2026-12-15T15:59:31Z",
+      "title": "DEC-0039. Consolidated component exchanges, bidirectional component ports and unique function port names.",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/dec-0039-19e02cc906164e5a84da411f871bb544.md"
     }
   ]
 }
