@@ -12,5 +12,18 @@
       "layout-template",
       "model-commit-e247edb"
     ]
+  },
+  "d028d48d-da10-466b-8c43-0b1f859d6920": {
+    "type": "html",
+    "name": "_LOxWAPiuEfGUf8mZRcmpyg__diagram__45f4719.html",
+    "package_name": "capella_views",
+    "path": "workspace/capella_view_milestones/2026-12-15/packages/capella_views/artifacts/2026-12/d028d48d-da10-466b-8c43-0b1f859d6920",
+    "created_at": "2026-12-15T18:41:34.139597+00:00",
+    "updated_at": "2026-12-15T18:41:34.139632+00:00",
+    "tags": [
+      "milestone",
+      "LAB",
+      "supporting chains"
+    ]
   }
 }
