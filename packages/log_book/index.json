@@ -1,6 +1,6 @@
 {
   "package": "log_book",
-  "entry_count": 79,
+  "entry_count": 80,
   "entries": [
     {
       "id": "dec-0001-5bc3345e91c9496dbeb50308c8f0a470",
@@ -1028,6 +1028,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0025-aa889d74723d44a6af2ca6347e9e4743.md"
+    },
+    {
+      "id": "note-0026-5bcbf845638a42f59899c27b045b5e6d",
+      "type": "note",
+      "timestamp": "2026-12-16T12:27:09Z",
+      "last_updated": "2026-12-16T12:27:09Z",
+      "title": "NOTE-0026. Physical components named in the reference sources, grouped by logical component (input to the Physical",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0026-5bcbf845638a42f59899c27b045b5e6d.md"
     }
   ]
 }
