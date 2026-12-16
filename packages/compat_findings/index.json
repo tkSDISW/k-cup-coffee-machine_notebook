@@ -1,6 +1,6 @@
 {
   "package": "compat_findings",
-  "entry_count": 40,
+  "entry_count": 41,
   "entries": [
     {
       "id": "note-0001-9770e91e7a3b42928cf8a9555f9183bd",
@@ -523,6 +523,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0038-07366a2548e84d47850819e6f0c3d82f.md"
+    },
+    {
+      "id": "obs-0039-b25f4711dfdf4183ac0f3137b4a8fe04",
+      "type": "observation",
+      "timestamp": "2026-12-16T14:27:28Z",
+      "last_updated": "2026-12-16T14:27:28Z",
+      "title": "## Compat finding 39: state machines can be read and renamed or described by patch, but not created, and the read-back",
+      "author": "Tony Komar",
+      "contributors": [
+        "Tony Komar"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0039-b25f4711dfdf4183ac0f3137b4a8fe04.md"
     }
   ]
 }
