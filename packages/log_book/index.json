@@ -916,7 +916,7 @@
       "id": "dec-0036-7f08cfb976344a4d80492bea4552e696",
       "type": "decision",
       "timestamp": "2026-12-15T02:15:43Z",
-      "last_updated": "2026-12-15T02:47:22Z",
+      "last_updated": "2026-12-17T14:41:02Z",
       "title": "## Decision: generalize the controller's function to Manage States; add a wake path",
       "author": "Tony Komar",
       "contributors": [
