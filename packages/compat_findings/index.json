@@ -528,7 +528,7 @@
       "id": "obs-0039-b25f4711dfdf4183ac0f3137b4a8fe04",
       "type": "observation",
       "timestamp": "2026-12-16T14:27:28Z",
-      "last_updated": "2026-12-17T14:32:51Z",
+      "last_updated": "2026-12-17T14:34:53Z",
       "title": "## Compat finding 39: state machines can be read and renamed or described by patch, but not created, and the read-back",
       "author": "Tony Komar",
       "contributors": [
