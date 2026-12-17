@@ -929,7 +929,7 @@
       "id": "dec-0037-59f06393202c421aa3b1cffaed0b0f72",
       "type": "decision",
       "timestamp": "2026-12-15T13:31:58Z",
-      "last_updated": "2026-12-15T13:31:58Z",
+      "last_updated": "2026-12-17T14:41:06Z",
       "title": "DEC-0037. Cleanup of the Brew Controller state machine and the power, status and command flows.",
       "author": "Tony Komar",
       "contributors": [
